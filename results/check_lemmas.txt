@@ -1,0 +1,6 @@
+(1) largest |Im root| over 400 random Hermitian kernels: 1.02e-15
+(2) largest relative error of the averaging identity: 6.57e-14
+(3) N=  4  max coefficient error 1.2500   N*error 5.000
+(3) N=  8  max coefficient error 0.6250   N*error 5.000
+(3) N= 16  max coefficient error 0.3125   N*error 5.000
+    exact average (K4 minus an edge): [ 1.       -0.       -5.       -0.        1.333333]

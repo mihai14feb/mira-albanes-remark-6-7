@@ -1,0 +1,9 @@
+F(u,v): average of 5040 determinants vs coefficients, max error 2.7e-12; table [-2, -2, -4, 1, 1, 10]
+vertices: 491592 | formula for P_G agrees with a direct tree recursion on the whole graph mod 2^61-1: True
+gcd(A,B) degree 0 deg B 129 roots above 2: 64 64 19s
+cut lemma, 300 random weighted cases, mismatches: 0
+  D_2 = 34/15 claimed 34/15
+  D_3 = 19/5 claimed 19/5
+  D_4 = 28/5 claimed 28/5
+Appendix A on graphs with <= 6 vertices: 208 tested, mismatches 0 | block graphs with an even cycle, <= 7 vertices: 46 (the paper's search reports 46)
+contained support: lambda_j^2 real and positive on 150 graphs, worst violation 3.7e-08 2s
