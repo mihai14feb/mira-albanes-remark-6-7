@@ -1,0 +1,9 @@
+order 1646 edges 1646 layers L0..L3 (1230, 312, 78, 20)
+layer 1 needed 208 found [208, 208]
+layer 2 needed 52 found [52, 52, 52, 52]
+layer 3 needed 14 found [14, 14, 14, 14, 14, 14, 14, 14]
+pendant lemma violations 0 (all-resonant cases 1614 )
+core reduction, log error 3.1e-12
+Section 7 equations: [-z2 - z3 - z4 + 3, z2*z4 - 1, -z1 - z5 + 2, z1*z3 + z1*z4 + z2*z5 + z3*z5 - 4, 1 - z0, z0*z2 + z0*z3 + z0*z4 + z1*z5 - 4]
+solutions: [{z0: 1, z1: 1, z2: 1, z3: 1, z4: 1, z5: 1}]
+constant term: -(x0*x2*x4 - x1*x3*x5)**2

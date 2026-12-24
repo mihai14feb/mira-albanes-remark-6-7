@@ -1,0 +1,28 @@
+mira:
+  type: article
+  title: On matching polynomials and matching matrices of graphs
+  author: Mira-Albanés, Jhon Jader
+  date: 2026
+  serial-number:
+    arxiv: "2612.29742"
+  url: https://arxiv.org/abs/2612.29742
+caleshu:
+  type: web
+  title: "Real-rootedness of the average of acyclic-orientation matching determinants"
+  author: Caleshu/math-conjectures
+  date: 2026-12-21
+  url: https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/AverageMatchingRealRooted.md
+trur:
+  type: web
+  title: "Prove Mira-Albanés Conjecture 6.6 on averaged matching determinants, pull request 46298"
+  author: the-omega-institute/trureturing
+  date: 2026-12-21
+  url: https://github.com/the-omega-institute/trureturing/pull/46298
+monfared:
+  type: article
+  title: Spectral characterization of matchings in graphs
+  author: ["Monfared, Keivan Hassani", "Mallik, Sudipta"]
+  date: 2016
+  serial-number:
+    arxiv: "1602.03590"
+  url: https://arxiv.org/abs/1602.03590

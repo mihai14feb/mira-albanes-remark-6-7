@@ -1,9 +1,11 @@
 import MiraAlbanes.Conjecture66
+import MiraAlbanes.ExactSupport
 
 /-!
 # Checks on the statements
 
-The definitions are tested on the one-edge graph, and the build fails if a theorem uses a nonstandard axiom.
+The definitions are tested on the one-edge graph, both theorems are restated with all project definitions written out,
+and the build fails if a theorem uses a nonstandard axiom.
 -/
 
 open Matrix LabelAverage
@@ -28,3 +30,26 @@ example (x : ℂ) : avgDet (⊤ : SimpleGraph (Fin 2)) x = x ^ 2 - 1 := by
 /-- info: 'LabelAverage.conjecture_6_6' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms LabelAverage.conjecture_6_6
+
+/-- Conjecture 6.6 in terms of Mathlib definitions only. -/
+example {V : Type} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj] (x : ℂ)
+    (hx : ((Fintype.card V).factorial : ℂ)⁻¹ * ∑ l : V ≃ Fin (Fintype.card V),
+      (x • (1 : Matrix V V ℂ) + Complex.I • Matrix.of (fun u v =>
+        if G.Adj u v then (if l u < l v then (1 : ℂ) else if l v < l u then -1 else 0) else 0)).det
+          = 0) : x.im = 0 :=
+  conjecture_6_6 G x hx
+
+/-- The counterexample to Remark 6.7 with exact support, in terms of Mathlib definitions only. -/
+example : ∃ (V : Type) (_ : Fintype V) (_ : DecidableEq V) (G : SimpleGraph V) (_ : DecidableRel G.Adj),
+    Fintype.card V = 1646 ∧
+    ¬ ∃ X : Matrix V V ℝ, Xᵀ = -X ∧ (∀ u v, X u v ≠ 0 ↔ G.Adj u v) ∧
+      ∀ x : ℂ, (x • (1 : Matrix V V ℂ) + Complex.I • X.map (fun r => (r : ℂ))).det =
+        ((Fintype.card V).factorial : ℂ)⁻¹ * ∑ l : V ≃ Fin (Fintype.card V),
+          (x • (1 : Matrix V V ℂ) + Complex.I • Matrix.of (fun u v =>
+            if G.Adj u v then (if l u < l v then (1 : ℂ) else if l v < l u then -1 else 0)
+              else 0)).det :=
+  exact_support_counterexample
+
+/-- info: 'LabelAverage.exact_support_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms LabelAverage.exact_support_counterexample
