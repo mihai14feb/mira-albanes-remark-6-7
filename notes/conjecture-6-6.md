@@ -4,7 +4,7 @@
 [trureturing PR 46298](https://github.com/the-omega-institute/trureturing/pull/46298) and in
 [Caleshu/math-conjectures](https://github.com/Caleshu/math-conjectures/blob/main/ResearchNotes/AverageMatchingRealRooted.md).
 The proof below was found independently and uses the same sampling idea. No priority is claimed.
-It is not yet verified in Lean.
+It is verified in Lean 4: see `lean/MiraAlbanes/Conjecture66.lean`.
 
 **Statement.** For every finite simple graph `G` on `n` vertices, `A(G; x) = (1/n!) * sum over labellings L of det(xI + i B_L)`
 has only real roots, where `(B_L)_uv = a_uv sgn(L(v) - L(u))`.
