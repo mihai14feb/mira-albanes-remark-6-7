@@ -12,7 +12,8 @@ so is Conjecture 6.6. The other answers in the table below are on paper only. No
 **Main result.** There is a connected unicyclic graph with 96 vertices such that `A(G; x) = det(xI + iX)` holds for no real
 skew-symmetric `X` that is nonzero exactly on the edges of `G`. It is a 6-cycle `0, …, 5` with three centres attached at each of
 the adjacent vertices `0` and `1`, three arms `u - p - q` at every cycle vertex and four at every centre.
-Proof: [notes/exact-support-96.md](notes/exact-support-96.md). Lean:
+Proof: [paper/exact-support-96.pdf](paper/exact-support-96.pdf) (5 pages; Markdown version in
+[notes/exact-support-96.md](notes/exact-support-96.md)). Lean:
 [lean/MiraAlbanes/ExactSupport96.lean](lean/MiraAlbanes/ExactSupport96.lean) (`LabelAverage.exact_support_counterexample96`).
 
 **Earlier counterexample.** A 6-cycle with four rounds of pendant vertices, on 1646 vertices.
@@ -46,7 +47,8 @@ Rayleigh sampling ([arXiv:1609.04195](https://arxiv.org/abs/1609.04195), Theorem
 
 ## Contents
 
-- `notes/exact-support-96.md` – the 96-vertex counterexample and its proof, with a map to the Lean modules.
+- `paper/exact-support-96.pdf` – the 96-vertex counterexample and its proof (Typst source in `paper/src/`).
+- `notes/exact-support-96.md` – the same proof in Markdown, with a map to the Lean modules.
 - `paper/exact-support-counterexample.pdf` – the 1646-vertex counterexample and its proof (Typst source in `paper/src/`).
 - `paper/draft-2026-12-24.pdf` – an older draft with the 491,592-vertex counterexample and the other results of the table. It
   predates the comparison with Caleshu/math-conjectures.
