@@ -1,3 +1,5 @@
 import MiraAlbanes.Conjecture66
 import MiraAlbanes.ExactSupport
 import MiraAlbanes.Audit
+import MiraAlbanes.ExactSupport96
+import MiraAlbanes.Audit96
