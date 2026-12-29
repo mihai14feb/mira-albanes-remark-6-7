@@ -59,4 +59,5 @@ Rayleigh sampling ([arXiv:1609.04195](https://arxiv.org/abs/1609.04195), Theorem
   prove that the 96-vertex graph is connected, and make the build fail if a theorem uses a nonstandard axiom. The 96-vertex
   proof is in `MiraAlbanes/Mira96/` and `MiraAlbanes/ExactSupport96.lean`.
 
-The mathematics and code were developed with AI assistance.
+The mathematics and code were developed with AI assistance. The 96-vertex construction and its proof are due to GPT-6.3 Astra.
+The Lean formalization of the 96-vertex result was written with Claude Opus 5.5.

@@ -3,7 +3,7 @@
 The proof below is verified in Lean 4: `LabelAverage.exact_support_counterexample96` in
 [lean/MiraAlbanes/ExactSupport96.lean](../lean/MiraAlbanes/ExactSupport96.lean), with the steps in
 [lean/MiraAlbanes/Mira96/](../lean/MiraAlbanes/Mira96/). The table at the end maps the sections to the Lean modules.
-We do not claim that 96 is minimal.
+We do not claim that 96 is minimal. The construction and the proof are due to GPT-6.3 Astra.
 
 ## 1. Statement and construction
 
