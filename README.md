@@ -16,6 +16,10 @@ Proof: [paper/exact-support-96.pdf](paper/exact-support-96.pdf) (5 pages; Markdo
 [notes/exact-support-96.md](notes/exact-support-96.md)). Lean:
 [lean/MiraAlbanes/ExactSupport96.lean](lean/MiraAlbanes/ExactSupport96.lean) (`LabelAverage.exact_support_counterexample96`).
 
+**Minimum order.** The smallest counterexample is unknown. A [computer-assisted argument](lower-bound/README.md)
+excludes all graphs on at most ten vertices, giving a range of **11 to 96**. The lower bound has not been formalized in Lean.
+[Browse the enumeration and certificates](lower-bound/) or [download the repository ZIP](https://github.com/mihai14feb/mira-albanes-remark-6-7/archive/refs/heads/main.zip) and open `lower-bound/`.
+
 **Earlier counterexample.** A 6-cycle with four rounds of pendant vertices, on 1646 vertices.
 Proof: [paper/exact-support-counterexample.pdf](paper/exact-support-counterexample.pdf) (5 pages). Lean:
 [lean/MiraAlbanes/ExactSupport.lean](lean/MiraAlbanes/ExactSupport.lean) (`LabelAverage.exact_support_counterexample`).
